@@ -1,5 +1,9 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=6E0000&width=435&lines=Welcome+friend.)](https://git.io/typing-svg)
 
+🔭 I’m currently working on Space Cybersecurity research.  
+🌱 I’m currently learning Rust and Coevolutionary Algorithms.  
+👯 I’m looking to collaborate on Aerospace/Space/Drone Cybersecurity.  
+🤔 I’m looking for help with Coevolutionary Algorithms and Federated Learning.  
 
 <!--
 **thewhiter0se/thewhiter0se** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
