@@ -1,4 +1,4 @@
-## [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=6E0000&width=435&lines=Welcome+friend.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=6E0000&width=435&lines=Welcome+friend.)](https://git.io/typing-svg)
 
 
 <!--
