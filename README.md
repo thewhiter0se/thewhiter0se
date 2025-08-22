@@ -9,7 +9,7 @@ Currently developing Rust-based CLI and GUI tools focused on attack tree analysi
 
 <a href="https://wigle.net"><img border="0" src="https://wigle.net/bi/KwDyg1V8FpryZts4CAvtXw.png"></a>
 
-Knowledgeable in: Rust 🦀 | Python 🐍 | C++ 💻 | SQL 🗄️ | HTML 📄 | CSS 🎨 | JavaScript ⚡ | Maltego 🕸️ | Wireshark 🦈 | Burp Suite 🛠️ | SecurityOnion 🧅 | Shodan 🌐 | Ghidra 🐉 | YARA 🧬 | ELK Stack 📊 | OSINT 🔍 | MITRE ATT&CK 🎯 | SPARTA 🚀
+Rust 🦀 | Python 🐍 | C++ 💻 | SQL 🗄️ | HTML 📄 | CSS 🎨 | JavaScript ⚡ | Maltego 🕸️ | Wireshark 🦈 | Burp Suite 🛠️ | SecurityOnion 🧅 | Shodan 🌐 | Ghidra 🐉 | YARA 🧬 | ELK Stack 📊 | OSINT 🔍 | MITRE ATT&CK 🎯 | SPARTA 🚀
 
 <!--
 **thewhiter0se/thewhiter0se** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
