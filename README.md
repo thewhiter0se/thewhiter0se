@@ -3,7 +3,7 @@
 🔭 I’m currently working on Space Cybersecurity research.  
 🌱 I’m currently learning Rust and Coevolutionary Algorithms.  
 👯 I’m looking to collaborate on Aerospace/Space/Drone Cybersecurity.  
-🤔 I’m looking for help with Coevolutionary Algorithms and Federated Learning.  
+🤔 I’m looking for help with Coevolutionary Algorithms and Federated Learning.
 
 <a href="https://wigle.net"><img border="0" src="https://wigle.net/bi/KwDyg1V8FpryZts4CAvtXw.png"></a>
 
