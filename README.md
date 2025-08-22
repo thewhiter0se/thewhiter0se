@@ -11,31 +11,31 @@ Currently developing Rust-based CLI and GUI tools focused on attack tree analysi
 
 <div align="center">Specialty</div>  
 <div align="center">Space Cybersecurity 🛸 | Aerospace Cybersecurity ✈️ | Drone Cybersecurity 🛡️ | Terrestrial Cybersecurity 🌍</div>  
-
+  
 <div align="center">Development</div>  
 <div align="center">Rust 🦀 | Python 🐍 | C++ 💻 | SQL 🗄️ | HTML 📄 | CSS 🎨 | JavaScript ⚡</div>  
-
+  
 <div align="center">Recon & Offensive Security</div>  
 <div align="center">OSINT 🔍 | Maltego 🕸️ | Shodan 🌐 | Nmap 📡 | Burp Suite 🛠️  |  Aircrack-ng 📶</div>  
-
+  
 <div align="center">Defensive Security & Threat Detection</div>  
 <div align="center">Wireshark 🦈 | SecurityOnion 🧅 | YARA 🧬 | ELK Stack 📊</div>  
-
+  
 <div align="center">Cloud & Infrastructure Security</div>  
 <div align="center">AWS ☁️ | Azure 🔷 | Google Cloud 🌐 | Docker 🐳 | Kubernetes 🔧 | Terraform 📜</div>  
-
+  
 <div align="center">Reverse Engineering & Forensics</div>  
 <div align="center">Ghidra 🐉 | OllyDbg 🐞 | x64dbg 🕹️ | Autopsy 🐕 | Sleuth Kit 🗂️ | FTK 🧩 |  Volatility 🧠</div>  
-
+  
 <div align="center">General Cybersecurity Frameworks</div>  
 <div align="center">MITRE ATT&CK 🎯 | Lockheed Martin Cyber Kill Chain 🔗 | Unified Kill Chain ⚔️ | Diamond Model 💎 | ISO/IEC 27001 📜 | NIST CSF 🏛️ | NIST RMF 🗂️ | NIST SP 800-53 📜</div>  
-
+  
 <div align="center">Space Frameworks</div>  
 <div align="center">TREKS 🛰️ | ESA SPACE-SHIELD 🛡️ | SPARTA 🚀</div>  
-
+  
 <div align="center">Aerospace, Radio & Autonomy</div>  
 <div align="center">Software Defined Radio 📻 | UAV Operations 🚁 | Space Vehicle Autonomous Systems 🤖</div>  
-
+  
 <div align="center">Drones</div>  
 <div align="center">GIS Mapping 🗺️ | Thermography 🌡️ | Photogrammetry 🛰️ | DroneDeploy 🗺️ | Pix4D 🛰️ | Mission Planner 📋 | QGroundControl 🎮 | OpenDroneMap 🌍 | DJI Terra 🚁</div>  
 <!--
