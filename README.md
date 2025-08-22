@@ -11,43 +11,42 @@ Currently developing Rust-based CLI and GUI tools focused on attack tree analysi
 
 ## Specialty
 <p align="center">Space Cybersecurity 🛸 | Aerospace Cybersecurity ✈️ | Drone Cybersecurity 🛡️ | Terrestrial Cybersecurity 🌍</p>  
-
   
-<div align="center">Development</div>  
+## Development
 <p align="center">Rust 🦀 | Python 🐍 | C++ 💻 | SQL 🗄️ | HTML 📄 | CSS 🎨 | JavaScript ⚡</p>  
 
   
-<div align="center">Recon & Offensive Security</div>  
+## Recon & Offensive Security 
 <p align="center">OSINT 🔍 | Maltego 🕸️ | Shodan 🌐 | Nmap 📡 | Burp Suite 🛠️  | Wardrive Mapping 📍 | Aircrack-ng 📶</p>  
 
   
-<div align="center">Defensive Security & Threat Detection</div>  
+## Defensive Security & Threat Detection
 <p align="center">Wireshark 🦈 | SecurityOnion 🧅 | YARA 🧬 | ELK Stack 📊</p>  
 
   
-<div align="center">Cloud & Infrastructure Security</div>  
+## Cloud & Infrastructure Security
 <p align="center">AWS ☁️ | Azure 🔷 | Google Cloud 🌐 | Docker 🐳 | Kubernetes 🔧 | Terraform 📜</p>  
 
   
-<div align="center">Reverse Engineering & Forensics</div>  
+## Reverse Engineering & Forensics
 <p align="center">Ghidra 🐉 | OllyDbg 🐞 | x64dbg 🕹️ | Autopsy 🐕 | Sleuth Kit 🗂️ | FTK 🧩 |  Volatility 🧠</p>  
 
   
-<div align="center">General Cybersecurity Frameworks</div>  
+## General Cybersecurity Frameworks
 <p align="center">MITRE ATT&CK 🎯 | Lockheed Martin Cyber Kill Chain 🔗 | Unified Kill Chain ⚔️ | Diamond Model 💎 | ISO/IEC 27001 📜 | NIST CSF 🏛️ | NIST RMF 🗂️ | NIST SP 800-53 📜</p>  
 
   
-<div align="center">Space Frameworks</div>  
+## Space Frameworks
 <p align="center">TREKS 🛰️ | ESA SPACE-SHIELD 🛡️ | SPARTA 🚀</p>  
 
   
-<div align="center">Aerospace, Radio & Autonomy</div>  
+## Aerospace, Radio & Autonomy
 <p align="center">Software Defined Radio 📻 | UAV Operations 🚁 | GPS Security 🛰️ | Satellite C4 📡 | Space Vehicle Autonomous Systems 🤖</p>  
 
-<div align="center">Artificial Intelligence</div>
+## Artificial Intelligence
 <p align="center">Reinforcement Learning 🎯 | Federated Learning 🌐 | Coevolutionary Algorithms ♻️ | Neural ODEs 📈
   
-<div align="center">Drones</div>  
+## Drones
 <p align="center">GIS Mapping 🗺️ | Thermography 🌡️ | Photogrammetry 🛰️ | DroneDeploy 🗺️ | Pix4D 🛰️ | Mission Planner 📋 | QGroundControl 🎮 | OpenDroneMap 🌍 | DJI Terra 🚁</p>  
 
 
