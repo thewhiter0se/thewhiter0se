@@ -9,9 +9,9 @@ Currently developing Rust-based CLI and GUI tools focused on attack tree analysi
 
 <a href="https://wigle.net"><img border="0" src="https://wigle.net/bi/KwDyg1V8FpryZts4CAvtXw.png"></a>
 <div align="right">
-Specialty  
+Specialty</div>  
 Space Cybersecurity 🛸 | Aerospace Cybersecurity ✈️ | Drone Cybersecurity 🛡️ | Terrestrial Cybersecurity 🌍
-</div>
+
 Development  
 Rust 🦀 | Python 🐍 | C++ 💻 | SQL 🗄️ | HTML 📄 | CSS 🎨 | JavaScript ⚡  
 
