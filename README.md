@@ -13,41 +13,41 @@ Currently developing Rust-based CLI and GUI tools focused on attack tree analysi
 Space Cybersecurity 🛸 | Aerospace Cybersecurity ✈️ | Drone Cybersecurity 🛡️ | Terrestrial Cybersecurity 🌍
   
 ## Development
-<p align="center">Rust 🦀 | Python 🐍 | C++ 💻 | SQL 🗄️ | HTML 📄 | CSS 🎨 | JavaScript ⚡</p>  
+Rust 🦀 | Python 🐍 | C++ 💻 | SQL 🗄️ | HTML 📄 | CSS 🎨 | JavaScript ⚡
 
   
 ## Recon & Offensive Security 
-<p align="center">OSINT 🔍 | Maltego 🕸️ | Shodan 🌐 | Nmap 📡 | Burp Suite 🛠️  | Wardrive Mapping 📍 | Aircrack-ng 📶</p>  
+OSINT 🔍 | Maltego 🕸️ | Shodan 🌐 | Nmap 📡 | Burp Suite 🛠️  | Wardrive Mapping 📍 | Aircrack-ng 📶
 
   
 ## Defensive Security & Threat Detection
-<p align="center">Wireshark 🦈 | SecurityOnion 🧅 | YARA 🧬 | ELK Stack 📊</p>  
+Wireshark 🦈 | SecurityOnion 🧅 | YARA 🧬 | ELK Stack 📊
 
   
 ## Cloud & Infrastructure Security
-<p align="center">AWS ☁️ | Azure 🔷 | Google Cloud 🌐 | Docker 🐳 | Kubernetes 🔧 | Terraform 📜</p>  
+AWS ☁️ | Azure 🔷 | Google Cloud 🌐 | Docker 🐳 | Kubernetes 🔧 | Terraform 📜
 
   
 ## Reverse Engineering & Forensics
-<p align="center">Ghidra 🐉 | OllyDbg 🐞 | x64dbg 🕹️ | Autopsy 🐕 | Sleuth Kit 🗂️ | FTK 🧩 |  Volatility 🧠</p>  
+Ghidra 🐉 | OllyDbg 🐞 | x64dbg 🕹️ | Autopsy 🐕 | Sleuth Kit 🗂️ | FTK 🧩 |  Volatility 🧠
 
   
 ## General Cybersecurity Frameworks
-<p align="center">MITRE ATT&CK 🎯 | Lockheed Martin Cyber Kill Chain 🔗 | Unified Kill Chain ⚔️ | Diamond Model 💎 | ISO/IEC 27001 📜 | NIST CSF 🏛️ | NIST RMF 🗂️ | NIST SP 800-53 📜</p>  
+MITRE ATT&CK 🎯 | Lockheed Martin Cyber Kill Chain 🔗 | Unified Kill Chain ⚔️ | Diamond Model 💎 | ISO/IEC 27001 📜 | NIST CSF 🏛️ | NIST RMF 🗂️ | NIST SP 800-53 📜 
 
   
 ## Space Frameworks
-<p align="center">TREKS 🛰️ | ESA SPACE-SHIELD 🛡️ | SPARTA 🚀</p>  
+TREKS 🛰️ | ESA SPACE-SHIELD 🛡️ | SPARTA 🚀  
 
   
 ## Aerospace, Radio & Autonomy
-<p align="center">Software Defined Radio 📻 | UAV Operations 🚁 | GPS Security 🛰️ | Satellite C4 📡 | Space Vehicle Autonomous Systems 🤖</p>  
+Software Defined Radio 📻 | UAV Operations 🚁 | GPS Security 🛰️ | Satellite C4 📡 | Space Vehicle Autonomous Systems 🤖
 
 ## Artificial Intelligence
-<p align="center">Reinforcement Learning 🎯 | Federated Learning 🌐 | Coevolutionary Algorithms ♻️ | Neural ODEs 📈
+Reinforcement Learning 🎯 | Federated Learning 🌐 | Coevolutionary Algorithms ♻️ | Neural ODEs 📈
   
 ## Drones
-<p align="center">GIS Mapping 🗺️ | Thermography 🌡️ | Photogrammetry 🛰️ | DroneDeploy 🗺️ | Pix4D 🛰️ | Mission Planner 📋 | QGroundControl 🎮 | OpenDroneMap 🌍 | DJI Terra 🚁</p>  
+GIS Mapping 🗺️ | Thermography 🌡️ | Photogrammetry 🛰️ | DroneDeploy 🗺️ | Pix4D 🛰️ | Mission Planner 📋 | QGroundControl 🎮 | OpenDroneMap 🌍 | DJI Terra 🚁
 
 
 <!--
