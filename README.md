@@ -8,7 +8,7 @@
 Currently developing Rust-based CLI and GUI tools focused on attack tree analysis for incident reporting, with an emphasis on mapping and understanding tactics, techniques, and procedures (TTPs).
 
 <a href="https://wigle.net"><img border="0" src="https://wigle.net/bi/KwDyg1V8FpryZts4CAvtXw.png"></a>
-
+<p align="right">
 Specialty  
 Space Cybersecurity 🛸 | Aerospace Cybersecurity ✈️ | Drone Cybersecurity 🛡️ | Terrestrial Cybersecurity 🌍
 
@@ -38,7 +38,7 @@ Software Defined Radio 📻 | UAV Operations 🚁 | Space Vehicle Autonomous Sys
 
 Drones  
 GIS Mapping 🗺️ | Thermography 🌡️ | Photogrammetry 🛰️ | DroneDeploy 🗺️ | Pix4D 🛰️ | Mission Planner 📋 | QGroundControl 🎮 | OpenDroneMap 🌍 | DJI Terra 🚁  
-
+</p>
 <!--
 **thewhiter0se/thewhiter0se** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
