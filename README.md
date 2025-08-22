@@ -9,19 +9,19 @@ Currently developing Rust-based CLI and GUI tools focused on attack tree analysi
 
 <a href="https://wigle.net"><img border="0" src="https://wigle.net/bi/KwDyg1V8FpryZts4CAvtXw.png"></a>
 
-Programming & Scripting
+Programming & Scripting  
 Rust 🦀 | Python 🐍 | C++ 💻 | SQL 🗄️ | HTML 📄 | CSS 🎨 | JavaScript ⚡ 
 
-Reconnaissance
+Reconnaissance  
 Maltego 🕸️ | Shodan 🌐 | OSINT 🔍 
 
-Offensive Security 
+Offensive Security  
 Burp Suite 🛠️ | YARA 🧬 | ELK Stack 📊 
 
-Defensive Security 
+Defensive Security  
 Digital Forensics 🧩| SecurityOnion 🧅| Wireshark 🦈 | Ghidra 🐉 
 
-Cybersecurity Frameworks
+Cybersecurity Frameworks  
 MITRE ATT&CK 🎯 | SPARTA 🚀 
 
 <!--
