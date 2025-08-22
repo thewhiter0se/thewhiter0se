@@ -9,20 +9,23 @@ Currently developing Rust-based CLI and GUI tools focused on attack tree analysi
 
 <a href="https://wigle.net"><img border="0" src="https://wigle.net/bi/KwDyg1V8FpryZts4CAvtXw.png"></a>
 
-Programming & Scripting  
-Rust 🦀 | Python 🐍 | C++ 💻 | SQL 🗄️ | HTML 📄 | CSS 🎨 | JavaScript ⚡ 
+Development  
+Rust 🦀 | Python 🐍 | C++ 💻 | SQL 🗄️ | HTML 📄 | CSS 🎨 | JavaScript ⚡  
 
-Reconnaissance  
-Maltego 🕸️ | Shodan 🌐 | OSINT 🔍 
+Recon & Offensive Security  
+OSINT 🔍 | Maltego 🕸️ | Shodan 🌐 | Nmap 📡 | Burp Suite 🛠️  |  Aircrack-ng 📶  
 
-Offensive Security  
-Burp Suite 🛠️ | YARA 🧬 | ELK Stack 📊 
+Defensive Security & Threat Detection  
+Wireshark 🦈 | SecurityOnion 🧅 | YARA 🧬 | ELK Stack 📊  
 
-Defensive Security  
-Digital Forensics 🧩| SecurityOnion 🧅| Wireshark 🦈 | Ghidra 🐉 
+Reverse Engineering & Forensics  
+Ghidra 🐉 | OllyDbg 🐞 | x64dbg 🕹️ | Autopsy 🐕 | Sleuth Kit 🗂️ | FTK 🧩 |  Volatility 🧠  
 
 Cybersecurity Frameworks  
-MITRE ATT&CK 🎯 | SPARTA 🚀 
+MITRE ATT&CK 🎯 | Lockheed Martin Cyber Kill Chain 🔗 | Unified Kill Chain ⚔️ | Diamond Model 💎 | ISO/IEC 27001 📜 | NIST CSF 🏛️ | NIST RMF 🗂️ | NIST SP 800-53 📜 | TREKS 🛰️ | SPARTA 🚀  
+
+Aerospace, Radio & Autonomy  
+Software Defined Radio 📻 | UAV Operations ✈️ | Drone Cybersecurity 🛡️ | Autonomous Systems 🤖 | Mapping 🗺️ | Thermography 🌡️ | Photogrammetry 🛰️ | DroneDeploy 🗺️ | Pix4D 🛰️ | Mission Planner 📋 | QGroundControl 🎮 | OpenDroneMap 🌍 | DJI Terra 🚁 
 
 <!--
 **thewhiter0se/thewhiter0se** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
