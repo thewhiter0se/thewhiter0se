@@ -21,7 +21,7 @@ OSINT 🔍 | Maltego 🕸️ | Shodan 🌐 | Nmap 📡 | Burp Suite 🛠️  |  
 Defensive Security & Threat Detection  
 Wireshark 🦈 | SecurityOnion 🧅 | YARA 🧬 | ELK Stack 📊  
 
-Cloud & Infrastructure Security
+Cloud & Infrastructure Security  
 AWS ☁️ | Azure 🔷 | Google Cloud 🌐 | Docker 🐳 | Kubernetes 🔧 | Terraform 📜  
 
 Reverse Engineering & Forensics  
