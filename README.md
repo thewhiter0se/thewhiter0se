@@ -18,7 +18,7 @@ Currently developing Rust-based CLI and GUI tools focused on attack tree analysi
 
   
 <div align="center">Recon & Offensive Security</div>  
-<p align="center">OSINT 🔍 | Maltego 🕸️ | Shodan 🌐 | Nmap 📡 | Burp Suite 🛠️  |  Aircrack-ng 📶</p>  
+<p align="center">OSINT 🔍 | Maltego 🕸️ | Shodan 🌐 | Nmap 📡 | Burp Suite 🛠️  | Wardrive Mapping 📍 | Aircrack-ng 📶</p>  
 
   
 <div align="center">Defensive Security & Threat Detection</div>  
@@ -42,8 +42,10 @@ Currently developing Rust-based CLI and GUI tools focused on attack tree analysi
 
   
 <div align="center">Aerospace, Radio & Autonomy</div>  
-<p align="center">Software Defined Radio 📻 | UAV Operations 🚁 | Space Vehicle Autonomous Systems 🤖</p>  
+<p align="center">Software Defined Radio 📻 | UAV Operations 🚁 | GPS Security 🛰️ | Satellite C4 📡 | Space Vehicle Autonomous Systems 🤖</p>  
 
+<div align="center">Artificial Intelligence</div>
+<p align="center">Reinforcement Learning 🎯 | Federated Learning 🌐 | Coevolutionary Algorithms ♻️ | Neural ODEs 📈
   
 <div align="center">Drones</div>  
 <p align="center">GIS Mapping 🗺️ | Thermography 🌡️ | Photogrammetry 🛰️ | DroneDeploy 🗺️ | Pix4D 🛰️ | Mission Planner 📋 | QGroundControl 🎮 | OpenDroneMap 🌍 | DJI Terra 🚁</p>  
