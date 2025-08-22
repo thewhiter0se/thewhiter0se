@@ -14,39 +14,39 @@ Currently developing Rust-based CLI and GUI tools focused on attack tree analysi
 
   
 <div align="center">Development</div>  
-<div align="center">Rust 🦀 | Python 🐍 | C++ 💻 | SQL 🗄️ | HTML 📄 | CSS 🎨 | JavaScript ⚡</div>  
+<p align="center">Rust 🦀 | Python 🐍 | C++ 💻 | SQL 🗄️ | HTML 📄 | CSS 🎨 | JavaScript ⚡</p>  
 
   
 <div align="center">Recon & Offensive Security</div>  
-<div align="center">OSINT 🔍 | Maltego 🕸️ | Shodan 🌐 | Nmap 📡 | Burp Suite 🛠️  |  Aircrack-ng 📶</div>  
+<p align="center">OSINT 🔍 | Maltego 🕸️ | Shodan 🌐 | Nmap 📡 | Burp Suite 🛠️  |  Aircrack-ng 📶</p>  
 
   
 <div align="center">Defensive Security & Threat Detection</div>  
-<div align="center">Wireshark 🦈 | SecurityOnion 🧅 | YARA 🧬 | ELK Stack 📊</div>  
+<p align="center">Wireshark 🦈 | SecurityOnion 🧅 | YARA 🧬 | ELK Stack 📊</p>  
 
   
 <div align="center">Cloud & Infrastructure Security</div>  
-<div align="center">AWS ☁️ | Azure 🔷 | Google Cloud 🌐 | Docker 🐳 | Kubernetes 🔧 | Terraform 📜</div>  
+<p align="center">AWS ☁️ | Azure 🔷 | Google Cloud 🌐 | Docker 🐳 | Kubernetes 🔧 | Terraform 📜</p>  
 
   
 <div align="center">Reverse Engineering & Forensics</div>  
-<div align="center">Ghidra 🐉 | OllyDbg 🐞 | x64dbg 🕹️ | Autopsy 🐕 | Sleuth Kit 🗂️ | FTK 🧩 |  Volatility 🧠</div>  
+<p align="center">Ghidra 🐉 | OllyDbg 🐞 | x64dbg 🕹️ | Autopsy 🐕 | Sleuth Kit 🗂️ | FTK 🧩 |  Volatility 🧠</p>  
 
   
 <div align="center">General Cybersecurity Frameworks</div>  
-<div align="center">MITRE ATT&CK 🎯 | Lockheed Martin Cyber Kill Chain 🔗 | Unified Kill Chain ⚔️ | Diamond Model 💎 | ISO/IEC 27001 📜 | NIST CSF 🏛️ | NIST RMF 🗂️ | NIST SP 800-53 📜</div>  
+<p align="center">MITRE ATT&CK 🎯 | Lockheed Martin Cyber Kill Chain 🔗 | Unified Kill Chain ⚔️ | Diamond Model 💎 | ISO/IEC 27001 📜 | NIST CSF 🏛️ | NIST RMF 🗂️ | NIST SP 800-53 📜</p>  
 
   
 <div align="center">Space Frameworks</div>  
-<div align="center">TREKS 🛰️ | ESA SPACE-SHIELD 🛡️ | SPARTA 🚀</div>  
+<p align="center">TREKS 🛰️ | ESA SPACE-SHIELD 🛡️ | SPARTA 🚀</p>  
 
   
 <div align="center">Aerospace, Radio & Autonomy</div>  
-<div align="center">Software Defined Radio 📻 | UAV Operations 🚁 | Space Vehicle Autonomous Systems 🤖</div>  
+<p align="center">Software Defined Radio 📻 | UAV Operations 🚁 | Space Vehicle Autonomous Systems 🤖</p>  
 
   
 <div align="center">Drones</div>  
-<div align="center">GIS Mapping 🗺️ | Thermography 🌡️ | Photogrammetry 🛰️ | DroneDeploy 🗺️ | Pix4D 🛰️ | Mission Planner 📋 | QGroundControl 🎮 | OpenDroneMap 🌍 | DJI Terra 🚁</div>  
+<p align="center">GIS Mapping 🗺️ | Thermography 🌡️ | Photogrammetry 🛰️ | DroneDeploy 🗺️ | Pix4D 🛰️ | Mission Planner 📋 | QGroundControl 🎮 | OpenDroneMap 🌍 | DJI Terra 🚁</p>  
 <!--
 **thewhiter0se/thewhiter0se** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
