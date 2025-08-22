@@ -9,34 +9,34 @@ Currently developing Rust-based CLI and GUI tools focused on attack tree analysi
 
 <a href="https://wigle.net"><img border="0" src="https://wigle.net/bi/KwDyg1V8FpryZts4CAvtXw.png"></a>
 
-Specialty  
+<div align="center">Specialty</div>  
 <div align="center">Space Cybersecurity 🛸 | Aerospace Cybersecurity ✈️ | Drone Cybersecurity 🛡️ | Terrestrial Cybersecurity 🌍</div>  
 
-Development  
+<div align="center">Development</div>  
 <div align="center">Rust 🦀 | Python 🐍 | C++ 💻 | SQL 🗄️ | HTML 📄 | CSS 🎨 | JavaScript ⚡</div>  
 
-Recon & Offensive Security  
+<div align="center">Recon & Offensive Security</div>  
 <div align="center">OSINT 🔍 | Maltego 🕸️ | Shodan 🌐 | Nmap 📡 | Burp Suite 🛠️  |  Aircrack-ng 📶</div>  
 
-Defensive Security & Threat Detection  
+<div align="center">Defensive Security & Threat Detection</div>  
 <div align="center">Wireshark 🦈 | SecurityOnion 🧅 | YARA 🧬 | ELK Stack 📊</div>  
 
-Cloud & Infrastructure Security  
+<div align="center">Cloud & Infrastructure Security</div>  
 <div align="center">AWS ☁️ | Azure 🔷 | Google Cloud 🌐 | Docker 🐳 | Kubernetes 🔧 | Terraform 📜</div>  
 
-Reverse Engineering & Forensics  
+<div align="center">Reverse Engineering & Forensics</div>  
 <div align="center">Ghidra 🐉 | OllyDbg 🐞 | x64dbg 🕹️ | Autopsy 🐕 | Sleuth Kit 🗂️ | FTK 🧩 |  Volatility 🧠</div>  
 
-General Cybersecurity Frameworks  
+<div align="center">General Cybersecurity Frameworks</div>  
 <div align="center">MITRE ATT&CK 🎯 | Lockheed Martin Cyber Kill Chain 🔗 | Unified Kill Chain ⚔️ | Diamond Model 💎 | ISO/IEC 27001 📜 | NIST CSF 🏛️ | NIST RMF 🗂️ | NIST SP 800-53 📜</div>  
 
-Space Frameworks  
+<div align="center">Space Frameworks</div>  
 <div align="center">TREKS 🛰️ | ESA SPACE-SHIELD 🛡️ | SPARTA 🚀</div>  
 
-Aerospace, Radio & Autonomy  
+<div align="center">Aerospace, Radio & Autonomy</div>  
 <div align="center">Software Defined Radio 📻 | UAV Operations 🚁 | Space Vehicle Autonomous Systems 🤖</div>  
 
-Drones  
+<div align="center">Drones</div>  
 <div align="center">GIS Mapping 🗺️ | Thermography 🌡️ | Photogrammetry 🛰️ | DroneDeploy 🗺️ | Pix4D 🛰️ | Mission Planner 📋 | QGroundControl 🎮 | OpenDroneMap 🌍 | DJI Terra 🚁</div>  
 <!--
 **thewhiter0se/thewhiter0se** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
