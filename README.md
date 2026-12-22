@@ -5,7 +5,7 @@
 👯 I’m looking to collaborate on Aerospace/Space/Drone Cybersecurity.  
 🤔 I’m looking for help with Coevolutionary Algorithms and Federated Learning.
 
-Currently developing Rust-based CLI and GUI tools focused on attack tree analysis for incident reporting, with an emphasis on mapping and understanding tactics, techniques, and procedures (TTPs).
+Currently developing Rust-based tools.
 
 <a href="https://wigle.net"><img border="0" src="https://wigle.net/bi/KwDyg1V8FpryZts4CAvtXw.png"></a>
 <!--
